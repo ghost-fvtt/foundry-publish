@@ -58,7 +58,7 @@
     "prettier": "3.10.3",
     "rimraf": "6.1.5",
     "commit-and-tag-version": "13.6.1",
-    "typescript": "5.9.3",
+    "typescript": "7.1.2",
     "typescript-eslint": "8.76.0"
   },
   "dependencies": {
