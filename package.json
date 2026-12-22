@@ -59,7 +59,7 @@
     "rimraf": "6.1.6",
     "commit-and-tag-version": "13.6.2",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.76.0"
+    "typescript-eslint": "8.77.0"
   },
   "dependencies": {
     "chalk": "^6.0.0",
