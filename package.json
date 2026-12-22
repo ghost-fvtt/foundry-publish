@@ -56,7 +56,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
     "prettier": "3.10.3",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "commit-and-tag-version": "13.6.1",
     "typescript": "5.9.3",
     "typescript-eslint": "8.76.0"
